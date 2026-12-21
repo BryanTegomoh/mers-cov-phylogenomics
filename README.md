@@ -25,4 +25,16 @@ Genetic similarity alone cannot identify where exposure occurred or establish a 
 
 ## Evidence status
 
-This repository links to the historical tree and summarizes published evidence. It contains no independently reconstructed tree or sequence collection.
+A reproducible workflow and a pinned public sequence snapshot are now in this
+repository. The snapshot reconciles 1,824 retrieved NCBI nucleotide records into
+1,084 canonical records carrying at least one annotated analysis locus, of which 577
+annotate ORF1ab, S and N completely. Phylogenies are being rebuilt from it; this
+section is replaced by measured findings when that rebuild and its validation
+complete.
+
+Two deposition facts are already settled against the archive. The Kazakhstan camel
+sequences of December 2025 are public as PZ019078 to PZ019081, but each is a 438 to
+737 nucleotide ORF1ab fragment rather than a genome, so any comparison with them is
+limited to that short region. No record with a 2026 collection date from China was
+present in the snapshot, so the Urumqi case sequences were not publicly deposited at
+retrieval time. Neither statement establishes that no further sequence exists.
