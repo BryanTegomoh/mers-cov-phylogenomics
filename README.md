@@ -1,16 +1,16 @@
 # MERS-CoV genomic epidemiology
 
-[Explore the historical Nextstrain tree](https://nextstrain.org/community/jrotieno/mers_cov)
+## Relationship to the historical Nextstrain tree
 
-## Where the historical tree ends
+James Richard Otieno’s [Nextstrain Community tree](https://nextstrain.org/community/jrotieno/mers_cov) includes 765 tips (428 camel and 337 human). The [published tree](https://github.com/jrotieno/mers_cov/blob/b74fe844368d237df616ee45b8ad11873e9b8294/auspice/mers_cov.json) was updated on 14 August 2025. The latest recorded sample date is 9 January 2024, and 18 tips lack a recorded date.
 
-The Nextstrain Community build by jrotieno covers 765 GenBank genomes from humans and camels. Its data update of 14 August 2025 predates both the December 2025 camel samples from Kazakhstan and the 2026 human cases in Urumqi, China.
+[Otieno’s dataset](https://github.com/jrotieno/mers_cov/blob/b74fe844368d237df616ee45b8ad11873e9b8294/README.md) supports placement and assignment to clades A, B and C. It does not assign lineages or include the workflow used to infer the tree. This repository documents a separate, locus-specific analysis from a pinned public snapshot. Neither resource independently confirms WHO’s lineage assignment for Urumqi case 3.
 
 ## Urumqi cases and sequence availability
 
 [Urumqi CDC](https://www.wlmq.gov.cn/wlmqs/c119054/202612/1f17bf8f205e42b7b5b2755fafce4a09.shtml) reported three confirmed cases on 18 December 2026. [WHO’s outbreak report of 20 December 2026](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638) described the sequencing findings below.
 
-| Case or sample | WHO finding | Database deposition | Public release |
+| Case or sample | WHO finding | Deposition reported? | Public release reported? |
 |---|---|---|---|
 | Urumqi case 1 | Metagenomic sequencing detected MERS-CoV on 30 November 2026. | Unconfirmed | Unconfirmed |
 | Urumqi case 2 | Metagenomic sequencing detected MERS-CoV on 6 December 2026. | Unconfirmed | Unconfirmed |
@@ -32,9 +32,8 @@ annotate ORF1ab, S and N completely. Phylogenies are being rebuilt from it; this
 section is replaced by measured findings when that rebuild and its validation
 complete.
 
-Two deposition facts are already settled against the archive. The Kazakhstan camel
-sequences of December 2025 are public as PZ019078 to PZ019081, but each is a 438 to
+The Kazakhstan camel sequences of December 2025 are public as PZ019078 to PZ019081, but each is a 438 to
 737 nucleotide ORF1ab fragment rather than a genome, so any comparison with them is
 limited to that short region. No record with a 2026 collection date from China was
-present in the snapshot, so the Urumqi case sequences were not publicly deposited at
-retrieval time. Neither statement establishes that no further sequence exists.
+present in the snapshot. That absence cannot establish whether the Urumqi case
+sequences were deposited elsewhere or under different metadata.
