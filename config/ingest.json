@@ -1,0 +1,31 @@
+{
+  "taxid": "1335626",
+  "datasets_executable": "datasets",
+  "publication_accessions": [
+    "PZ019078.1",
+    "PZ019079.1",
+    "PZ019080.1",
+    "PZ019081.1"
+  ],
+  "legacy_refseq_accessions": [
+    "NC_038294.1"
+  ],
+  "references": [
+    "Tylonycteris bat coronavirus HKU4",
+    "Pipistrellus bat coronavirus HKU5",
+    "Hedgehog coronavirus 1",
+    "Rousettus bat coronavirus HKU9"
+  ],
+  "reference_accessions": {},
+  "excluded_source_filters": [
+    "srcdb_pdb[PROP]",
+    "gbdiv_pat[PROP]"
+  ],
+  "outgroup_reference": "Rousettus bat coronavirus HKU9",
+  "publication_bioprojects": [],
+  "case_sequence_checks": {
+    "urumqi_2026": "txid1335626[Organism:exp] AND (Urumqi[All Fields] OR Xinjiang[All Fields] OR China[All Fields])",
+    "kazakhstan_camel": "txid1335626[Organism:exp] AND Kazakhstan[All Fields]",
+    "collected_2025_2026": "txid1335626[Organism:exp] AND 2025/01/01:2026/12/31[Publication Date]"
+  }
+}

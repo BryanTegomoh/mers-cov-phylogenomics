@@ -1,0 +1,55 @@
+"""Run all locus analyses. Execute from the project root with make build."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(workflow.basedir).parent))
+from mers.common import COMMUNITY_PREFIX
+
+LOCI = ["ORF1ab", "S", "N"]
+
+rule all:
+    input:
+        expand("auspice/mers_{locus}.json", locus=LOCI),
+        expand("auspice/" + COMMUNITY_PREFIX + "_{locus}.json", locus=LOCI),
+        expand("results/{locus}/analysis.json", locus=LOCI),
+
+rule prepare:
+    input:
+        records="data/public/records.gb.gz",
+        metadata="data/public/metadata.tsv",
+        settings="config/analysis.json",
+        implementation="mers/phylogeny.py",
+    output:
+        "results/{locus}/prepared.json",
+    threads: 16
+    shell:
+        "python -m mers.phylogeny prepare --locus {wildcards.locus}"
+
+rule infer:
+    input:
+        "results/{locus}/prepared.json",
+        "mers/phylogeny.py",
+    output:
+        "results/{locus}/inferred.json",
+    threads: 16
+    shell:
+        "python -m mers.phylogeny infer --locus {wildcards.locus}"
+
+rule export:
+    input:
+        "results/{locus}/inferred.json",
+        "mers/phylogeny.py",
+    output:
+        "auspice/mers_{locus}.json",
+        "results/{locus}/analysis.json",
+    threads: 1
+    shell:
+        "python -m mers.phylogeny export --locus {wildcards.locus}"
+
+rule community:
+    input:
+        "auspice/mers_{locus}.json",
+    output:
+        "auspice/" + COMMUNITY_PREFIX + "_{locus}.json",
+    shell:
+        "cp {input:q} {output:q}"

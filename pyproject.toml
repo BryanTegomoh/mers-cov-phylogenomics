@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mers-cov-phylogenomics"
+version = "0.1.0"
+requires-python = ">=3.12"
+description = "Reproducible locus-specific MERS-CoV genomic epidemiology"
+dependencies = ["biopython==1.86", "numpy==2.3.5", "scipy==1.16.3", "matplotlib==3.10.8"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.2", "mypy==1.19.1", "ruff==0.14.10"]
+
+[tool.setuptools.packages.find]
+include = ["mers*"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+# Biopython exposes partially annotated APIs. Keep our interfaces strict while
+# permitting calls into this external library's unannotated implementations.
+untyped_calls_exclude = ["Bio"]
+
+[[tool.mypy.overrides]]
+module = ["Bio.*", "scipy.*", "matplotlib.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

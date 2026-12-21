@@ -1,0 +1,17 @@
+{
+  "seed": 1335626,
+  "bootstrap": 1000,
+  "shalrt": 1000,
+  "threads": 16,
+  "minimum_cds_fraction": 0.9,
+  "maximum_ambiguity_fraction": 0.05,
+  "primary_maximum_codon_missing_fraction": 0.5,
+  "sensitivity_maximum_codon_missing_fraction": 0.0,
+  "minimum_partial_overlap_nt": 150,
+  "partial_window_overlap_fraction": 0.9,
+  "partial_window_recent_year": 2024,
+  "maximum_partial_windows": 6,
+  "partial_window_context_tips": 80,
+  "temporal_permutations": 100,
+  "tools": {"mafft": "mafft", "iqtree": "iqtree", "augur": "augur", "nextclade": "nextclade"}
+}
